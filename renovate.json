@@ -1,6 +1,12 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": [
-    "config:recommended"
-  ]
+  "extends": ["config:recommended"],
+  "constraints": {
+    "npm": "^11.0.0"
+  },
+  "automerge": false,
+  "major": {
+    "dependencyDashboardApproval": true
+  },
+  "baseBranchPatterns": ["dev"]
 }
