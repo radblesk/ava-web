@@ -48,35 +48,22 @@
         "description": "完全兼容你的新 iPhone Duo。<highlighted>合上、展开、半开、竖屏或横屏</highlighted>，Ava 都能原生适配。无论你想在外屏上使用<highlighted>以内容为中心的紧凑外观</highlighted>，还是在内屏上浏览<highlighted>丰富的内容</highlighted>，都没问题。"
       }
     },
-    "notice": "Ava 正在<bold>积极开发中</bold>，<bold>暂未开源</bold>。我目前正在等待 Reddit 关于 API 使用条款申请的回复。在此之前，<highlighted>TestFlight 链接保持禁用状态</highlighted>。",
     "buttons": {
       "testflight": {
         "title": "TestFlight Beta",
-        "symbol": "fan",
-        "link": "https://testflight.apple.com/join/Ua9VHj99",
-        "alt": "TestFlight 按钮",
-        "disabled": "false"
+        "alt": "TestFlight 按钮"
       },
       "discord": {
         "title": "Discord",
-        "symbol": "discord",
-        "link": "https://discord.gg/Yh3E2YYrKu",
-        "alt": "Discord 按钮",
-        "disabled": "false"
+        "alt": "Discord 按钮"
       },
       "github": {
         "title": "GitHub",
-        "symbol": "github",
-        "link": "https://github.com/radblesk/",
-        "alt": "GitHub 按钮",
-        "disabled": "false"
+        "alt": "GitHub 按钮"
       },
       "developer": {
         "title": "请我喝杯咖啡",
-        "symbol": "coffee-icon",
-        "link": "https://donate.stripe.com/3cI4gAc0HfDP60D8hZ5gc00",
-        "alt": "捐赠按钮",
-        "disabled": "false"
+        "alt": "捐赠按钮"
       }
     },
     "disclaimers": {

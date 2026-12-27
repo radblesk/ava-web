@@ -16,6 +16,7 @@ import { routing } from "@/i18n/routing";
 import { notFound } from "next/navigation";
 import { getTranslations } from "next-intl/server";
 import { Analytics } from "@vercel/analytics/next";
+import Divider from "@/components/Divider";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { siteUrl } from "@/lib/alternates";
@@ -167,8 +168,7 @@ export default async function LocaleLayout({
         <NextIntlClientProvider>
           <Navbar />
           {children}
-          {/* Divider */}
-          <div className="bg-foreground my-16 h-px w-full mask-x-from-0"></div>
+          <Divider />
           <Footer />
         </NextIntlClientProvider>
         <Analytics />

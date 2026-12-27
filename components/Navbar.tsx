@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
+import { discordUrl } from "@/lib/links";
 
 // Images Imports
 import rbLogo from "@/public/monogram-dark.svg";
@@ -28,7 +29,7 @@ export default function Navbar() {
 
         <div className="flex items-center gap-3">
           <a
-            href="https://discord.gg/Yh3E2YYrKu"
+            href={discordUrl}
             title="Join Ava on Discord"
             className="mx-2 hover:opacity-75 md:mx-5"
           >

@@ -4,6 +4,7 @@ import Image from "next/image";
 import bezel from "@/public/bezel-portrait.png";
 import screen from "@/public/feed-screen.webp";
 import { useTranslations } from "next-intl";
+import { richText } from "@/lib/richText";
 
 export default function FeatureBlock1() {
   const t = useTranslations("homepage.features.feature1");
@@ -15,14 +16,7 @@ export default function FeatureBlock1() {
           {t("headline")}
         </h2>
         <p className="max-w-sm leading-8 text-zinc-600 dark:text-zinc-400">
-          {t.rich("description", {
-            highlighted: (chunks) => (
-              <span className="font-medium text-zinc-950 dark:text-zinc-50">
-                {chunks}
-              </span>
-            ),
-            br: () => <br></br>,
-          })}
+          {t.rich("description", richText)}
         </p>
       </div>
 

@@ -15,3 +15,14 @@ export type CompatibilityCardProps = {
 export type SectionHeaderProps = {
   text: string;
 };
+
+export type LinkButton = {
+  key: string;
+  symbol: string;
+  url: string;
+  disabled?: boolean;
+};
+
+export type MarkdownProps = {
+  children: string;
+};

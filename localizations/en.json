@@ -48,35 +48,22 @@
         "description": "Fully compatible with your new iPhone Duo. <highlighted>Closed, opened, half-opened, portrait or landscape</highlighted>. Ava just natively adapts to all of them, whether you want <highlighted>compact, content-centric look</highlighted> on your outer display or <highlighted>rich content</highlighted> on your inner display."
       }
     },
-    "notice": "Ava is in <bold>active development</bold> and <bold>is not open-source (for now)</bold>. I am currently waiting for a follow-up on my API usage terms request to Reddit. Until then, the <highlighted>TestFlight link stays disabled</highlighted>.",
     "buttons": {
       "testflight": {
         "title": "TestFlight Beta",
-        "symbol": "fan",
-        "link": "https://testflight.apple.com/join/Ua9VHj99",
-        "alt": "TestFlight Button",
-        "disabled": "false"
+        "alt": "TestFlight Button"
       },
       "discord": {
         "title": "Discord",
-        "symbol": "discord",
-        "link": "https://discord.gg/Yh3E2YYrKu",
-        "alt": "Discord Button",
-        "disabled": "false"
+        "alt": "Discord Button"
       },
       "github": {
         "title": "GitHub",
-        "symbol": "github",
-        "link": "https://github.com/radblesk/",
-        "alt": "GitHub Button",
-        "disabled": "false"
+        "alt": "GitHub Button"
       },
       "developer": {
         "title": "Buy me a Coffee",
-        "symbol": "coffee-icon",
-        "link": "https://donate.stripe.com/3cI4gAc0HfDP60D8hZ5gc00",
-        "alt": "Donate Button",
-        "disabled": "false"
+        "alt": "Donate Button"
       }
     },
     "disclaimers": {

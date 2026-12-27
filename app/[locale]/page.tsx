@@ -11,6 +11,8 @@
 import type { Metadata } from "next";
 import { useTranslations } from "next-intl";
 import { pageAlternates } from "@/lib/alternates";
+import { linkButtons, testflightUrl } from "@/lib/links";
+import { richText } from "@/lib/richText";
 import { Link } from "@/i18n/navigation";
 import type { LocalePageProps } from "@/types/pages";
 import Image from "next/image";
@@ -82,10 +84,6 @@ export default function Home() {
     },
   ];
 
-  // Buttons Data
-  const buttons = t.raw("buttons");
-  const buttonKeys = Object.keys(buttons);
-
   return (
     <div className="relative flex min-h-screen items-center justify-center overflow-y-auto bg-radial-[at_50%_5%] from-[#D1E1EC]/45 to-zinc-100 to-70% sm:to-50% dark:from-[#00101C] dark:to-zinc-950">
       <main className="relative flex h-svh min-h-fit w-full max-w-xl flex-col items-center justify-center gap-10 px-6 py-12 sm:max-w-7xl sm:gap-20 sm:px-16 lg:py-22">
@@ -122,11 +120,7 @@ export default function Home() {
           </h1>
           <p className="text-lg leading-6 text-balance text-zinc-600 sm:leading-7 dark:text-zinc-400">
             {t.rich("hero.subheadline", {
-              highlighted: (chunks) => (
-                <span className="font-medium text-zinc-950 dark:text-zinc-50">
-                  {chunks}
-                </span>
-              ),
+              ...richText,
               dataCollectionLink: (chunks) => (
                 <a href="#dataCollection" className="font-bold underline">
                   <sup>{chunks}</sup>
@@ -137,7 +131,7 @@ export default function Home() {
         </section>
 
         <a
-          href="https://testflight.apple.com/join/Ua9VHj99"
+          href={testflightUrl}
           className="group flex items-center gap-x-2 rounded-full border border-sky-500/25 bg-sky-200 px-4 py-2 text-lg font-medium text-zinc-950 transition duration-500 will-change-transform before:absolute before:inset-0 before:z-0 before:rounded-full before:bg-transparent before:shadow-lg before:shadow-sky-600/0 before:transition before:duration-500 hover:bg-sky-500 hover:text-zinc-50 hover:before:shadow-sky-600/25 motion-safe:hover:-translate-y-1 dark:bg-sky-950 dark:text-zinc-50 dark:hover:bg-sky-600 dark:hover:before:shadow-sky-500/20"
         >
           <Image
@@ -190,36 +184,16 @@ export default function Home() {
         <Divider />
 
         <section className="flex flex-col gap-12">
-          {/* Notice */}
-          {/*<div className="relative flex w-full justify-center">*/}
-          {/*  <SectionHeader text={headers[1].text ?? ""} />*/}
-
-          {/*  <p className="relative max-w-md text-center text-base text-zinc-600 dark:text-zinc-400">*/}
-          {/*    {t.rich("notice", {*/}
-          {/*      bold: (chunks) => (*/}
-          {/*        <span className="font-medium text-zinc-950 dark:text-zinc-50">*/}
-          {/*          {chunks}*/}
-          {/*        </span>*/}
-          {/*      ),*/}
-          {/*      highlighted: (chunks) => (*/}
-          {/*        <span className="font-medium text-orange-600 dark:text-orange-500">*/}
-          {/*          {chunks}*/}
-          {/*        </span>*/}
-          {/*      ),*/}
-          {/*    })}*/}
-          {/*  </p>*/}
-          {/*</div>*/}
-
           {/* Buttons */}
           <div className="z-10 flex max-w-sm flex-wrap gap-4 text-base font-medium sm:max-w-lg">
-            {buttonKeys.map((key) => (
+            {linkButtons.map(({ key, symbol, url, disabled }) => (
               <Button
                 key={key}
                 title={t(`buttons.${key}.title`)}
-                url={t(`buttons.${key}.link`)}
-                symbol={t(`buttons.${key}.symbol`)}
+                url={url}
+                symbol={symbol}
                 alt={t(`buttons.${key}.alt`)}
-                disabled={t(`buttons.${key}.disabled`) === "true"}
+                disabled={disabled}
               />
             ))}
           </div>
@@ -237,11 +211,7 @@ export default function Home() {
               className="text-xs text-pretty text-zinc-600 dark:text-zinc-400"
             >
               {t.rich(`disclaimers.${key}`, {
-                highlighted: (chunks) => (
-                  <span className="font-medium text-zinc-950 dark:text-zinc-50">
-                    {chunks}
-                  </span>
-                ),
+                ...richText,
                 policy: (chunks) => (
                   <Link
                     href="/privacy"

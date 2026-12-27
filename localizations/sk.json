@@ -48,35 +48,22 @@
         "description": "Plne kompatibilné s vaším novým iPhonom Duo. <highlighted>Zatvorený, otvorený, napoly otvorený, na výšku aj na šírku</highlighted>. Ava sa všetkým týmto režimom natívne prispôsobí, či už chcete <highlighted>kompaktný vzhľad zameraný na obsah</highlighted> na vonkajšom displeji, alebo <highlighted>bohatý obsah</highlighted> na vnútornom displeji."
       }
     },
-    "notice": "Ava je v <bold>aktívnom vývoji</bold> a <bold>nie je open-source (zatiaľ)</bold>. Momentálne čakám na odpoveď ohľadom mojej žiadosti o podmienky používania API od Redditu. Do tej doby <highlighted>zostáva odkaz na TestFlight vypnutý</highlighted>.",
     "buttons": {
       "testflight": {
         "title": "TestFlight Beta",
-        "symbol": "fan",
-        "link": "https://testflight.apple.com/join/Ua9VHj99",
-        "alt": "Tlačidlo TestFlight",
-        "disabled": "false"
+        "alt": "Tlačidlo TestFlight"
       },
       "discord": {
         "title": "Discord",
-        "symbol": "discord",
-        "link": "https://discord.gg/Yh3E2YYrKu",
-        "alt": "Tlačidlo Discord",
-        "disabled": "false"
+        "alt": "Tlačidlo Discord"
       },
       "github": {
         "title": "GitHub",
-        "symbol": "github",
-        "link": "https://github.com/radblesk/",
-        "alt": "Tlačidlo GitHub",
-        "disabled": "false"
+        "alt": "Tlačidlo GitHub"
       },
       "developer": {
         "title": "Kúp mi kávu",
-        "symbol": "coffee-icon",
-        "link": "https://donate.stripe.com/3cI4gAc0HfDP60D8hZ5gc00",
-        "alt": "Tlačidlo na príspevok",
-        "disabled": "false"
+        "alt": "Tlačidlo na príspevok"
       }
     },
     "disclaimers": {

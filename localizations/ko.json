@@ -48,35 +48,22 @@
         "description": "새로운 iPhone Duo와 완벽하게 호환됩니다. <highlighted>접은 상태, 펼친 상태, 반쯤 펼친 상태, 세로 또는 가로 방향</highlighted>. 외부 디스플레이에서 <highlighted>콘텐츠 중심의 컴팩트한 화면</highlighted>을 원하든, 내부 디스플레이에서 <highlighted>풍부한 콘텐츠</highlighted>를 원하든 Ava는 모든 상태에 네이티브로 적응합니다."
       }
     },
-    "notice": "Ava는 <bold>활발히 개발 중</bold>이며 <bold>오픈소스가 아닙니다(현재로서는)</bold>. 현재 Reddit에 API 사용 약관 요청에 대한 답변을 기다리고 있습니다. 그때까지 <highlighted>TestFlight 링크는 비활성화 상태</highlighted>로 유지됩니다.",
     "buttons": {
       "testflight": {
         "title": "TestFlight Beta",
-        "symbol": "fan",
-        "link": "https://testflight.apple.com/join/Ua9VHj99",
-        "alt": "TestFlight 버튼",
-        "disabled": "false"
+        "alt": "TestFlight 버튼"
       },
       "discord": {
         "title": "Discord",
-        "symbol": "discord",
-        "link": "https://discord.gg/Yh3E2YYrKu",
-        "alt": "Discord 버튼",
-        "disabled": "false"
+        "alt": "Discord 버튼"
       },
       "github": {
         "title": "GitHub",
-        "symbol": "github",
-        "link": "https://github.com/radblesk/",
-        "alt": "GitHub 버튼",
-        "disabled": "false"
+        "alt": "GitHub 버튼"
       },
       "developer": {
         "title": "커피 한 잔 사주기",
-        "symbol": "coffee-icon",
-        "link": "https://donate.stripe.com/3cI4gAc0HfDP60D8hZ5gc00",
-        "alt": "후원 버튼",
-        "disabled": "false"
+        "alt": "후원 버튼"
       }
     },
     "disclaimers": {
