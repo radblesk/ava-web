@@ -9,7 +9,8 @@ interface ReleaseNotesEntry {
 
 export async function fetchReleaseNotes() {
   const response = await fetch(`${githubBase}/index.json`, {
-    next: { revalidate: 300 },
+    // Always fresh, so new releases show up on the first page load
+    cache: "no-store",
   });
 
   if (!response.ok) {
