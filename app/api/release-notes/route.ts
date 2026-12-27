@@ -1,8 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { validateAuthorization } from "@/lib/validation";
-
-const githubBase: string =
-  "https://raw.githubusercontent.com/radblesk/avaapp-changelog/refs/heads/production";
+import { fetchReleaseFile, fetchReleaseIndex } from "@/lib/fetchReleaseNotes";
 
 export async function GET(request: NextRequest) {
   // Validate if request was made from Ava app with a valid bearer token
@@ -19,16 +17,7 @@ export async function GET(request: NextRequest) {
   try {
     // Fill in missing parameters from the newest matching release in the index
     if (!version || !build) {
-      const indexResponse = await fetch(`${githubBase}/index.json`, {
-        cache: "no-store",
-      });
-
-      if (!indexResponse.ok) {
-        throw new Error("Failed to fetch release notes index");
-      }
-
-      const releases: { version: string; build: number }[] =
-        await indexResponse.json();
+      const releases = await fetchReleaseIndex();
       const latest = releases.find(
         (release) =>
           (!version || release.version === version) &&
@@ -46,15 +35,14 @@ export async function GET(request: NextRequest) {
       build = String(latest.build);
     }
 
-    // Construct version key (e.g., 1.0-4) and final path to release notes file on GitHub
+    // Construct version key (e.g., 1.0-4), it is also the name of the release notes file
     const versionKey = `${version}-${build}`;
-    const finalPath: string = `${githubBase}/release-notes/${versionKey}.md`;
 
     if (!/^\d+\.\d+(?:\.\d+)?-\d+$/.test(versionKey)) {
       return NextResponse.json({ error: "Invalid version" }, { status: 400 });
     }
 
-    const response = await fetch(`${finalPath}`, { next: { revalidate: 300 } });
+    const response = await fetchReleaseFile(`${versionKey}.md`);
 
     if (response.status === 404) {
       return NextResponse.json(

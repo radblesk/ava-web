@@ -1,13 +1,5 @@
 import Image from "next/image";
-
-// Types
-type Props = {
-  title: string;
-  url: string;
-  symbol: string;
-  alt: string;
-  disabled?: boolean;
-};
+import type { ButtonProps } from "@/types/components";
 
 export default function Button({
   title,
@@ -15,7 +7,7 @@ export default function Button({
   symbol,
   alt,
   disabled = false,
-}: Props) {
+}: ButtonProps) {
   return (
     <a
       role="button"

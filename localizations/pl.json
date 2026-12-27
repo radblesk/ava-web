@@ -48,35 +48,22 @@
         "description": "W pełni zgodna z Twoim nowym iPhone’em Duo. <highlighted>Zamknięty, otwarty, półotwarty, w pionie lub w poziomie</highlighted>. Ava natywnie dostosowuje się do każdego z tych trybów, niezależnie od tego, czy chcesz <highlighted>kompaktowego wyglądu skupionego na treści</highlighted> na ekranie zewnętrznym, czy <highlighted>bogatej treści</highlighted> na ekranie wewnętrznym."
       }
     },
-    "notice": "Ava jest <bold>aktywnie rozwijana</bold> i <bold>nie jest open source (na razie)</bold>. Obecnie czekam na odpowiedź dotyczącą mojego wniosku o warunki korzystania z API od Reddit. Do tego czasu <highlighted>link do TestFlight pozostaje wyłączony</highlighted>.",
     "buttons": {
       "testflight": {
         "title": "TestFlight Beta",
-        "symbol": "fan",
-        "link": "https://testflight.apple.com/join/Ua9VHj99",
-        "alt": "Przycisk TestFlight",
-        "disabled": "false"
+        "alt": "Przycisk TestFlight"
       },
       "discord": {
         "title": "Discord",
-        "symbol": "discord",
-        "link": "https://discord.gg/Yh3E2YYrKu",
-        "alt": "Przycisk Discord",
-        "disabled": "false"
+        "alt": "Przycisk Discord"
       },
       "github": {
         "title": "GitHub",
-        "symbol": "github",
-        "link": "https://github.com/radblesk/",
-        "alt": "Przycisk GitHub",
-        "disabled": "false"
+        "alt": "Przycisk GitHub"
       },
       "developer": {
         "title": "Postaw mi kawę",
-        "symbol": "coffee-icon",
-        "link": "https://donate.stripe.com/3cI4gAc0HfDP60D8hZ5gc00",
-        "alt": "Przycisk wsparcia",
-        "disabled": "false"
+        "alt": "Przycisk wsparcia"
       }
     },
     "disclaimers": {

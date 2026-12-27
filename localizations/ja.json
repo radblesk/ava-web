@@ -48,35 +48,22 @@
         "description": "新しいiPhone Duoに完全対応。<highlighted>閉じた状態、開いた状態、半開き、縦向き、横向き</highlighted>。外側のディスプレイでは<highlighted>コンパクトでコンテンツ中心の表示</highlighted>、内側のディスプレイでは<highlighted>リッチなコンテンツ</highlighted>と、Avaはあらゆる状態にネイティブに適応します。"
       }
     },
-    "notice": "Avaは<bold>現在開発中</bold>で、<bold>オープンソースではありません(今のところ)</bold>。現在、RedditへのAPI利用規約に関するリクエストの返答待ちです。それまで<highlighted>TestFlightリンクは無効</highlighted>のままとなります。",
     "buttons": {
       "testflight": {
         "title": "TestFlight Beta",
-        "symbol": "fan",
-        "link": "https://testflight.apple.com/join/Ua9VHj99",
-        "alt": "TestFlightボタン",
-        "disabled": "false"
+        "alt": "TestFlightボタン"
       },
       "discord": {
         "title": "Discord",
-        "symbol": "discord",
-        "link": "https://discord.gg/Yh3E2YYrKu",
-        "alt": "Discordボタン",
-        "disabled": "false"
+        "alt": "Discordボタン"
       },
       "github": {
         "title": "GitHub",
-        "symbol": "github",
-        "link": "https://github.com/radblesk/",
-        "alt": "GitHubボタン",
-        "disabled": "false"
+        "alt": "GitHubボタン"
       },
       "developer": {
         "title": "コーヒーをおごる",
-        "symbol": "coffee-icon",
-        "link": "https://donate.stripe.com/3cI4gAc0HfDP60D8hZ5gc00",
-        "alt": "寄付ボタン",
-        "disabled": "false"
+        "alt": "寄付ボタン"
       }
     },
     "disclaimers": {

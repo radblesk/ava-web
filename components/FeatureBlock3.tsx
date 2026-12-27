@@ -14,6 +14,7 @@ import Image from "next/image";
 import bezel from "@/public/ipad-bezel.webp";
 import screen from "@/public/ipadscreen.webp";
 import { useTranslations } from "next-intl";
+import { richText } from "@/lib/richText";
 
 export default function FeatureBlock3() {
   const t = useTranslations("homepage.features.feature3");
@@ -25,14 +26,7 @@ export default function FeatureBlock3() {
           {t("headline")}
         </h2>
         <p className="max-w-xl leading-8 text-zinc-600 dark:text-zinc-400">
-          {t.rich("description", {
-            highlighted: (chunks) => (
-              <span className="font-medium text-zinc-950 dark:text-zinc-50">
-                {chunks}
-              </span>
-            ),
-            br: () => <br></br>,
-          })}
+          {t.rich("description", richText)}
         </p>
       </div>
 

@@ -16,16 +16,12 @@ import { routing } from "@/i18n/routing";
 import { notFound } from "next/navigation";
 import { getTranslations } from "next-intl/server";
 import { Analytics } from "@vercel/analytics/next";
+import Divider from "@/components/Divider";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { siteUrl } from "@/lib/alternates";
 import { socialMetadata } from "@/lib/socialMetadata";
-
-// Types
-type Props = {
-  children: React.ReactNode;
-  params: Promise<{ locale: string }>;
-};
+import type { LocaleLayoutProps } from "@/types/pages";
 
 // Fonts
 const avaSans = Reddit_Sans({
@@ -55,7 +51,9 @@ export function generateViewport(): Viewport {
 }
 
 // MARK: - Metadata
-export async function generateMetadata({ params }: Props): Promise<Metadata> {
+export async function generateMetadata({
+  params,
+}: LocaleLayoutProps): Promise<Metadata> {
   // Detect locale from params and get translations for metadata
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "metadata" });
@@ -122,7 +120,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   };
 }
 
-export default async function LocaleLayout({ children, params }: Props) {
+export default async function LocaleLayout({
+  children,
+  params,
+}: LocaleLayoutProps) {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "metadata" });
   if (!hasLocale(routing.locales, locale)) {
@@ -152,7 +153,9 @@ export default async function LocaleLayout({ children, params }: Props) {
   };
 
   return (
-    <html lang={locale} className="scroll-smooth">
+    // data-scroll-behavior turns smooth scrolling off while changing pages,
+    // otherwise Link opens pages scrolled down by the height of the navbar
+    <html lang={locale} className="scroll-smooth" data-scroll-behavior="smooth">
       <head>
         <script
           type="application/ld+json"
@@ -162,11 +165,10 @@ export default async function LocaleLayout({ children, params }: Props) {
       <body
         className={`${avaSans.variable} ${avaMono.variable} font-sans antialiased select-none`}
       >
-        <Navbar />
         <NextIntlClientProvider>
+          <Navbar />
           {children}
-          {/* Divider */}
-          <div className="bg-foreground my-16 h-px w-full mask-x-from-0"></div>
+          <Divider />
           <Footer />
         </NextIntlClientProvider>
         <Analytics />

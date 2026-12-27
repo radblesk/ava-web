@@ -48,35 +48,22 @@
         "description": "Totalmente compatible con tu nuevo iPhone Duo. <highlighted>Cerrado, abierto, medio abierto, en vertical u horizontal</highlighted>. Ava se adapta de forma nativa a todos los modos, tanto si quieres un <highlighted>aspecto compacto y centrado en el contenido</highlighted> en la pantalla exterior como <highlighted>contenido enriquecido</highlighted> en la pantalla interior."
       }
     },
-    "notice": "Ava está en <bold>desarrollo activo</bold> y <bold>no es de código abierto (por ahora)</bold>. Actualmente estoy esperando una respuesta sobre mi solicitud de términos de uso de la API de Reddit. Hasta entonces, <highlighted>el enlace de TestFlight permanece deshabilitado</highlighted>.",
     "buttons": {
       "testflight": {
         "title": "TestFlight Beta",
-        "symbol": "fan",
-        "link": "https://testflight.apple.com/join/Ua9VHj99",
-        "alt": "Botón de TestFlight",
-        "disabled": "false"
+        "alt": "Botón de TestFlight"
       },
       "discord": {
         "title": "Discord",
-        "symbol": "discord",
-        "link": "https://discord.gg/Yh3E2YYrKu",
-        "alt": "Botón de Discord",
-        "disabled": "false"
+        "alt": "Botón de Discord"
       },
       "github": {
         "title": "GitHub",
-        "symbol": "github",
-        "link": "https://github.com/radblesk/",
-        "alt": "Botón de GitHub",
-        "disabled": "false"
+        "alt": "Botón de GitHub"
       },
       "developer": {
         "title": "Invítame a un café",
-        "symbol": "coffee-icon",
-        "link": "https://donate.stripe.com/3cI4gAc0HfDP60D8hZ5gc00",
-        "alt": "Botón de donación",
-        "disabled": "false"
+        "alt": "Botón de donación"
       }
     },
     "disclaimers": {

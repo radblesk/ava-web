@@ -3,8 +3,7 @@
 import { useLocale, useTranslations } from "next-intl";
 import { usePathname, useRouter } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
-
-type Locale = (typeof routing.locales)[number];
+import type { Locale } from "@/types/i18n";
 
 // Each language is listed under its own name, so visitors can always find theirs
 const languageNames: Record<Locale, string> = {

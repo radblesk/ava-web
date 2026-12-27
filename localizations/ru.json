@@ -48,35 +48,22 @@
         "description": "Полная совместимость с вашим новым iPhone Duo. <highlighted>Закрыт, открыт, полуоткрыт, в портретной или альбомной ориентации</highlighted>. Ava нативно адаптируется к любому режиму, хотите ли вы <highlighted>компактный вид с акцентом на контент</highlighted> на внешнем дисплее или <highlighted>насыщенный контент</highlighted> на внутреннем."
       }
     },
-    "notice": "Ava находится в <bold>активной разработке</bold> и <bold>не является open source (пока)</bold>. В данный момент я жду ответа по моему запросу на условия использования API от Reddit. До тех пор <highlighted>ссылка на TestFlight остаётся неактивной</highlighted>.",
     "buttons": {
       "testflight": {
         "title": "TestFlight Beta",
-        "symbol": "fan",
-        "link": "https://testflight.apple.com/join/Ua9VHj99",
-        "alt": "Кнопка TestFlight",
-        "disabled": "false"
+        "alt": "Кнопка TestFlight"
       },
       "discord": {
         "title": "Discord",
-        "symbol": "discord",
-        "link": "https://discord.gg/Yh3E2YYrKu",
-        "alt": "Кнопка Discord",
-        "disabled": "false"
+        "alt": "Кнопка Discord"
       },
       "github": {
         "title": "GitHub",
-        "symbol": "github",
-        "link": "https://github.com/radblesk/",
-        "alt": "Кнопка GitHub",
-        "disabled": "false"
+        "alt": "Кнопка GitHub"
       },
       "developer": {
         "title": "Угостите меня кофе",
-        "symbol": "coffee-icon",
-        "link": "https://donate.stripe.com/3cI4gAc0HfDP60D8hZ5gc00",
-        "alt": "Кнопка пожертвования",
-        "disabled": "false"
+        "alt": "Кнопка пожертвования"
       }
     },
     "disclaimers": {

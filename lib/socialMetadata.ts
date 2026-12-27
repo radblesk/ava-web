@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { localizedUrl } from "@/lib/alternates";
+import type { SocialMetadataOptions } from "@/types/metadata";
 
 const ogLocaleMap: Record<string, string> = {
   en: "en_US",
@@ -16,14 +17,6 @@ const ogLocaleMap: Record<string, string> = {
   ru: "ru_RU",
 };
 
-type Options = {
-  locale: string;
-  path?: string;
-  title: string;
-  description: string;
-  siteName: string;
-};
-
 // Link previews. Next.js replaces these objects as a whole instead of merging
 // them with the layout, so every page needs the complete set
 export function socialMetadata({
@@ -32,7 +25,7 @@ export function socialMetadata({
   title,
   description,
   siteName,
-}: Options): Pick<Metadata, "openGraph" | "twitter"> {
+}: SocialMetadataOptions): Pick<Metadata, "openGraph" | "twitter"> {
   return {
     openGraph: {
       title,

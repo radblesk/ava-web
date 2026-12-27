@@ -1,5 +1,7 @@
 import Image from "next/image";
 import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
+import { discordUrl } from "@/lib/links";
 
 // Images Imports
 import rbLogo from "@/public/monogram-dark.svg";
@@ -11,7 +13,7 @@ export default function Navbar() {
   return (
     <nav className="sticky top-0 z-50 flex h-14 w-full items-center justify-center border-b border-zinc-200 bg-zinc-100/75 py-4 backdrop-blur-lg backdrop-saturate-150 dark:border-zinc-800 dark:bg-zinc-950/75">
       <div className="relative flex h-full w-full max-w-7xl items-center justify-between">
-        <a href="/" className="flex h-full w-fit items-center gap-3">
+        <Link href="/" className="flex h-full w-fit items-center gap-3">
           <Image
             preload={true}
             src={rbLogo}
@@ -23,11 +25,11 @@ export default function Navbar() {
           />
           <div className="bg-foreground h-full w-px -skew-12"></div>
           <h1 className="text-xl font-medium sm:text-2xl">Ava for Reddit</h1>
-        </a>
+        </Link>
 
         <div className="flex items-center gap-3">
           <a
-            href="https://discord.gg/Yh3E2YYrKu"
+            href={discordUrl}
             title="Join Ava on Discord"
             className="mx-2 hover:opacity-75 md:mx-5"
           >

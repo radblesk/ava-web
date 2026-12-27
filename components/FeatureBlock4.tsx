@@ -3,6 +3,7 @@ import Image from "next/image";
 // Media Import
 import image from "@/public/duo-promo.webp";
 import { useTranslations } from "next-intl";
+import { richText } from "@/lib/richText";
 
 export default function FeatureBlock4() {
   const t = useTranslations("homepage.features.feature4");
@@ -14,14 +15,7 @@ export default function FeatureBlock4() {
           {t("headline")}
         </h2>
         <p className="max-w-sm leading-8 text-zinc-600 dark:text-zinc-400">
-          {t.rich("description", {
-            highlighted: (chunks) => (
-              <span className="font-medium text-zinc-950 dark:text-zinc-50">
-                {chunks}
-              </span>
-            ),
-            br: () => <br></br>,
-          })}
+          {t.rich("description", richText)}
         </p>
       </div>
 
