@@ -1,3 +1,4 @@
+import LanguageSwitcher from "@/components/LanguageSwitcher";
 import SectionHeader from "@/components/SectionHeader";
 import Image from "next/image";
 import footerLogo from "@/public/wide-dark.svg";
@@ -52,6 +53,7 @@ export default function Footer() {
           {t("footer.releaseNotesLink")}
         </a>
       </div>
+      <LanguageSwitcher />
     </footer>
   );
 }

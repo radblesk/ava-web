@@ -18,6 +18,8 @@ import { getTranslations } from "next-intl/server";
 import { Analytics } from "@vercel/analytics/next";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import { siteUrl } from "@/lib/alternates";
+import { socialMetadata } from "@/lib/socialMetadata";
 
 // Types
 type Props = {
@@ -35,21 +37,6 @@ const avaMono = Reddit_Mono({
   variable: "--font-ava-mono",
   subsets: ["latin"],
 });
-
-// Helpers
-const ogLocaleMap: Record<string, string> = {
-  en: "en_US",
-  sk: "sk_SK",
-  cs: "cs_CZ",
-  es: "es_ES",
-  de: "de_DE",
-  fr: "fr_FR",
-  pt: "pt_BR",
-  zh: "zh_CN",
-  ja: "ja_JP",
-  ko: "ko_KR",
-  ru: "ru_RU",
-};
 
 // MARK: - Viewport
 export function generateViewport(): Viewport {
@@ -75,23 +62,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   return {
     // Base
-    metadataBase: new URL("https://ava.radobley.com"),
-    alternates: {
-      canonical: `/${locale}`,
-      languages: {
-        "cs-CZ": "/cs",
-        "de-DE": "/de",
-        "es-ES": "/es",
-        "fr-FR": "/fr",
-        "ja-JP": "/ja",
-        "ko-KR": "/ko",
-        "pl-PL": "/pl",
-        "pt-BR": "/pt",
-        "ru-RU": "/ru",
-        "sk-SK": "/sk",
-        "zh-CN": "/zh",
-      },
-    },
+    metadataBase: new URL(siteUrl),
     title: {
       template: "%s | Ava",
       default: t("title"),
@@ -113,22 +84,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       telephone: false,
     },
 
-    // Open Graph
-    openGraph: {
+    // Open Graph and Twitter
+    ...socialMetadata({
+      locale,
       title: t("title"),
       description: t("description"),
-      url: "https://ava.radobley.com",
       siteName: t("title"),
-      images: [
-        {
-          url: "/opengraph-image.jpg",
-          width: 800,
-          height: 600,
-        },
-      ],
-      locale: ogLocaleMap[locale] || "en_US",
-      type: "website",
-    },
+    }),
 
     // Robots
     robots: {
@@ -143,14 +105,6 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         "max-image-preview": "large",
         "max-snippet": -1,
       },
-    },
-
-    // Twitter
-    twitter: {
-      card: "summary_large_image",
-      title: t("title"),
-      description: t("description"),
-      images: ["/twitter-image.jpg"],
     },
 
     // Verification
@@ -209,10 +163,12 @@ export default async function LocaleLayout({ children, params }: Props) {
         className={`${avaSans.variable} ${avaMono.variable} font-sans antialiased select-none`}
       >
         <Navbar />
-        <NextIntlClientProvider>{children}</NextIntlClientProvider>
-        {/* Divider */}
-        <div className="bg-foreground my-16 h-px w-full mask-x-from-0"></div>
-        <Footer />
+        <NextIntlClientProvider>
+          {children}
+          {/* Divider */}
+          <div className="bg-foreground my-16 h-px w-full mask-x-from-0"></div>
+          <Footer />
+        </NextIntlClientProvider>
         <Analytics />
       </body>
     </html>

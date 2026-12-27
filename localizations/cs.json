@@ -21,42 +21,47 @@
     },
     "hero": {
       "headline": "Ava for Reddit <super>(beta)</super>",
-      "subheadline": "Ava je <highlighted>plně nativní Reddit klient pro iOS</highlighted>, inspirovaný <highlighted>tím nejlepším z Apolla</highlighted> a vytvořený od základu pomocí <highlighted>Swiftu a SwiftUI</highlighted>. Každý detail je ručně vytvořen tak, aby působil rychle, čistě a <highlighted>nezaměnitelně iOS</highlighted>. Ava se zaměřuje na to, na čem nejvíc záleží: rychlost, soukromí, rozsáhlou přizpůsobitelnost a vybroušený uživatelský zážitek — <highlighted>bez sledování, sběru dat nebo kompromisů.</highlighted>"
+      "subheadline": "Ava je <highlighted>plně nativní Reddit klient pro iOS</highlighted>, inspirovaný <highlighted>tím nejlepším z Apolla</highlighted> a vytvořený od základu pomocí <highlighted>Swiftu a SwiftUI</highlighted>. Každý detail je ručně vytvořen tak, aby působil rychle, čistě a <highlighted>nezaměnitelně iOS</highlighted>. Ava se zaměřuje na to, na čem nejvíc záleží: rychlost, soukromí, rozsáhlou přizpůsobitelnost a vybroušený uživatelský zážitek <highlighted>bez sledování, sběru dat nebo kompromisů<dataCollectionLink>1</dataCollectionLink>.</highlighted>",
+      "buttonTitle": "Připojit se k betě na TestFlightu"
     },
     "compatibility": {
       "headline": "Dostupné na:",
-      "atLaunch": "Brzy",
-      "later": "Konec roku 2026",
+      "atLaunch": "Stáhnout na TestFlightu",
+      "later": "Později",
       "footer": "Minimální podporovaná verze je 26 a novější"
     },
     "features": {
       "feature1": {
         "headline": "Váš Reddit, váš způsob",
-        "description": "Přizpůsobte si, co jiné aplikace nedovolí měnit. Vyberte si <highlighted>motivy</highlighted>, upravte rozestupy a odsazení příspěvků, skryjte tlačítka pro hlasování, když vám překážejí. Chcete info o subredditu nahoře? Dole? Hotovo. Přepínejte mezi <highlighted>plným a kompaktním stylem</highlighted>, kdykoli se vám zachce.<br></br><br></br><highlighted>Odfiltrujte šum:</highlighted> kompletně zablokujte uživatele, filtrujte podle klíčových slov v názvech nebo flairech, skryjte celé subreddity ze svých feedů. Vidíte jen to, co chcete vidět."
+        "description": "Přizpůsobte si, co jiné aplikace nedovolí měnit. Vyberte si <highlighted>styl</highlighted>, upravte rozestupy a odsazení příspěvků, skryjte tlačítka pro hlasování, když vám překážejí. Chcete info o subredditu nahoře? Dole? Hotovo. Přepínejte mezi <highlighted>plným a kompaktním stylem</highlighted>, kdykoli se vám zachce.<br></br><br></br><highlighted>Odfiltrujte šum:</highlighted> kompletně zablokujte uživatele, filtrujte podle klíčových slov v názvech nebo flairech, skryjte celé subreddity ze svých feedů. Vidíte jen to, co chcete vidět."
       },
       "feature2": {
-        "headline": "Nativní aplikace dělá rozdíl",
-        "description": "Žádné zpomalení, žádné čekání—jen <highlighted>plynulé, okamžité odezvy</highlighted>, které drží krok s tím, jak rychle scrollujete. Nativní Swift znamená, že všechno působí plynule a živě. Štědrá mezera, větší média, <highlighted>barevné indikátory hloubky</highlighted>, takže nikdy neztratíte přehled o vláknech komentářů. Plná podpora iPadu s řádným split view. Prostě to funguje tak, jak byste čekali."
+        "headline": "Vytvořeno pro lidi",
+        "description": "Štědré rozestupy, větší média přímo v příspěvcích a <highlighted>barevné indikátory hloubky</highlighted>, takže nikdy neztratíte přehled o vláknech komentářů. Klepněte, podržte, odpovězte, sdílejte jako obrázek nebo si přesuňte plovoucí tlačítko pro přeskočení komentáře. <highlighted>Prostě to funguje tak, jak byste čekali.</highlighted> <br></br><br></br> <highlighted>Chybí TL;DR?</highlighted> Ava nabízí funkci <highlighted>Souhrny příspěvků<modelAvailabilityLink>2</modelAvailabilityLink></highlighted>, která využívá <highlighted>model přímo v zařízení</highlighted>, takže souhrny získáte rychle a zdarma a zároveň <highlighted>zůstanou soukromé!</highlighted>"
       },
       "feature3": {
         "headline": "Navrženo pro iPad",
-        "description": "Ne jen roztažené—<highlighted>skutečně navržené pro iPad</highlighted>. Opravdové <highlighted>dvousloupcové rozložení</highlighted> s postranním panelem pro subreddity a soustředěným detailním zobrazením feedů, příspěvků a komentářů. Plná podpora <highlighted>Split View a multitaskingu</highlighted>, vyvážené rozestupy a škálování, které působí nativně na větších displejích. Ava se přizpůsobuje ploše, ne naopak."
+        "description": "Nejen roztažené, ale <highlighted>skutečně navržené pro iPad</highlighted>. Opravdové <highlighted>dvousloupcové rozložení</highlighted> s postranním panelem pro subreddity a soustředěným detailním zobrazením feedů, příspěvků a komentářů. Plná podpora <highlighted>adaptivního rozložení</highlighted>, vyvážené rozestupy a škálování, které na větších displejích působí nativně. <highlighted>Ava se přizpůsobuje ploše, ne naopak.</highlighted>"
+      },
+      "feature4": {
+        "headline": "Připraveno na Duo",
+        "description": "Plně kompatibilní s vaším novým iPhonem Duo. <highlighted>Zavřený, otevřený, napůl otevřený, na výšku i na šířku</highlighted>. Ava se všem těmto režimům nativně přizpůsobí, ať už chcete <highlighted>kompaktní vzhled zaměřený na obsah</highlighted> na vnějším displeji, nebo <highlighted>bohatý obsah</highlighted> na vnitřním displeji."
       }
     },
     "notice": "Ava je v <bold>aktivním vývoji</bold> a <bold>není open-source (zatím)</bold>. Momentálně čekám na odpověď ohledně mé žádosti o podmínky užívání API od Redditu. Do té doby <highlighted>zůstává odkaz na TestFlight vypnutý</highlighted>.",
     "buttons": {
       "testflight": {
-        "title": "TestFlight",
+        "title": "TestFlight Beta",
         "symbol": "fan",
-        "link": "stop looking for the link",
+        "link": "https://testflight.apple.com/join/Ua9VHj99",
         "alt": "Tlačítko TestFlight",
-        "disabled": "true"
+        "disabled": "false"
       },
-      "subreddit": {
-        "title": "r/AvaApp",
-        "symbol": "reddit",
-        "link": "https://www.reddit.com/r/AvaApp",
-        "alt": "Tlačítko Subreddit",
+      "discord": {
+        "title": "Discord",
+        "symbol": "discord",
+        "link": "https://discord.gg/Yh3E2YYrKu",
+        "alt": "Tlačítko Discord",
         "disabled": "false"
       },
       "github": {
@@ -67,17 +72,32 @@
         "disabled": "false"
       },
       "developer": {
-        "title": "Vývojář",
-        "symbol": "monogram-dark",
-        "link": "https://www.radobley.sk",
-        "alt": "Tlačítko stránky vývojáře",
+        "title": "Kup mi kávu",
+        "symbol": "coffee-icon",
+        "link": "https://donate.stripe.com/3cI4gAc0HfDP60D8hZ5gc00",
+        "alt": "Tlačítko pro příspěvek",
         "disabled": "false"
       }
+    },
+    "disclaimers": {
+      "dataCollection": "<sup>1</sup> Pro účely vývoje a ladění Ava shromažďuje <highlighted>anonymní</highlighted> hlášení o pádech a některá hlášení o selhání sítě. Data jsou <highlighted>anonymizována ještě předtím, než opustí vaše zařízení</highlighted>, a z HTTP požadavků jsou odstraněny adresy URL, dotazy i těla. <highlighted>Žádná data z Redditu nikdy neopustí vaše zařízení.</highlighted> Více informací o sběru dat najdete v <highlighted><policy>Zásadách ochrany osobních údajů</policy></highlighted>.",
+      "modelAvailability": "<sup>2</sup> Souhrny příspěvků závisí na dostupnosti modelu v zařízení a jsou k dispozici pouze na zařízeních s podporou Apple Intelligence."
     },
     "footer": {
       "affiliate": "Ava je nezávislý klient třetí strany a není nijak spojena, podporována ani propojena s Reddit, Inc.",
       "reserved": "Všechna práva vyhrazena.",
-      "appleTrademark": "Apple TV, Apple Watch, iPad, iPad Air, iPhone, iPod a iPod touch jsou ochranné známky společnosti Apple Inc., registrované v USA a dalších zemích."
+      "appleTrademark": "Apple TV, Apple Watch, iPad, iPad Air, iPhone, iPod a iPod touch jsou ochranné známky společnosti Apple Inc., registrované v USA a dalších zemích.",
+      "privacyPolicyLink": "Zásady ochrany osobních údajů",
+      "releaseNotesLink": "Poznámky k vydání",
+      "language": "Jazyk"
     }
+  },
+  "releaseNotes": {
+    "header": "Poznámky k vydání",
+    "description": "Podívejte se, co je nového v Ava for Reddit: nové funkce, vylepšení a opravy chyb v každém vydání."
+  },
+  "privacy": {
+    "title": "Zásady ochrany osobních údajů",
+    "description": "Zjistěte, jaké informace Ava for Reddit zpracovává, jak je používá a jak chrání vaše soukromí."
   }
 }

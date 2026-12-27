@@ -1,7 +1,34 @@
+import type { Metadata } from "next";
 import ReactMarkdown from "react-markdown";
+import { pageAlternates } from "@/lib/alternates";
+import { socialMetadata } from "@/lib/socialMetadata";
 import remarkGfm from "remark-gfm";
 import { getFormatter, getTranslations } from "next-intl/server";
 import { fetchReleaseNotes } from "@/lib/fetchReleaseNotes";
+
+type Props = {
+  params: Promise<{ locale: string }>;
+};
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { locale } = await params;
+  const t = await getTranslations({ locale });
+  const title = t("releaseNotes.header");
+  const description = t("releaseNotes.description");
+
+  return {
+    title,
+    description,
+    alternates: pageAlternates(locale, "/release-notes"),
+    ...socialMetadata({
+      locale,
+      path: "/release-notes",
+      title: `${title} | Ava`,
+      description,
+      siteName: t("metadata.title"),
+    }),
+  };
+}
 
 export default async function Page() {
   const t = await getTranslations("releaseNotes");
