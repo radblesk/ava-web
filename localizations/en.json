@@ -88,10 +88,16 @@
       "reserved": "All Rights Reserved.",
       "appleTrademark": "Apple TV, Apple Watch, iPad, iPad Air, iPhone, iPod, and iPod touch are trademarks of Apple Inc., registered in the U.S. and other countries.",
       "privacyPolicyLink": "Privacy Policy",
-      "releaseNotesLink": "Release Notes"
+      "releaseNotesLink": "Release Notes",
+      "language": "Language"
     }
   },
   "releaseNotes": {
-    "header": "Release Notes"
+    "header": "Release Notes",
+    "description": "See what's new in Ava for Reddit: new features, improvements and bug fixes in every release."
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "description": "Learn what information Ava for Reddit processes, how it is used and how your privacy is protected."
   }
 }

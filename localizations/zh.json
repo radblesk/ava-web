@@ -21,42 +21,47 @@
     },
     "hero": {
       "headline": "Ava for Reddit <super>(测试版)</super>",
-      "subheadline": "Ava 是一款<highlighted>完全原生的 iOS Reddit 客户端</highlighted>，灵感来自 <highlighted>Apollo 的精华</highlighted>，使用 <highlighted>Swift 和 SwiftUI</highlighted> 从零打造。每个细节都经过精心雕琢，力求快速、简洁，并<highlighted>彻底展现 iOS 风格</highlighted>。Ava 专注于最重要的东西：速度、隐私、深度定制和精致的用户体验——<highlighted>不跟踪、不收集数据、不妥协。</highlighted>"
+      "subheadline": "Ava 是一款<highlighted>完全原生的 iOS Reddit 客户端</highlighted>，灵感来自 <highlighted>Apollo 的精华</highlighted>，使用 <highlighted>Swift 和 SwiftUI</highlighted> 从零打造。每个细节都经过精心雕琢，力求快速、简洁，并<highlighted>彻底展现 iOS 风格</highlighted>。Ava 专注于最重要的东西：速度、隐私、深度定制和精致的用户体验，<highlighted>不跟踪、不收集数据、不妥协<dataCollectionLink>1</dataCollectionLink>。</highlighted>",
+      "buttonTitle": "加入 TestFlight 测试"
     },
     "compatibility": {
       "headline": "支持平台：",
-      "atLaunch": "即将推出",
-      "later": "2026年底",
+      "atLaunch": "在 TestFlight 下载",
+      "later": "稍后推出",
       "footer": "最低支持版本为 26 及更高版本"
     },
     "features": {
       "feature1": {
         "headline": "你的 Reddit，你说了算",
-        "description": "自定义其他应用不让你碰的设置。选择你的<highlighted>主题</highlighted>，调整帖子间距和边距，不喜欢投票按钮就隐藏它。想把 subreddit 信息放在上面？还是下面？随你。随时在<highlighted>完整样式和紧凑样式</highlighted>之间切换。<br></br><br></br><highlighted>过滤噪音：</highlighted>彻底屏蔽用户，根据标题或标签中的关键词过滤，从信息流中隐藏整个 subreddit。只看你想看的内容。"
+        "description": "自定义其他应用不让你碰的设置。选择你的<highlighted>风格</highlighted>，调整帖子间距和边距，不喜欢投票按钮就隐藏它。想把 subreddit 信息放在上面？还是下面？随你。随时在<highlighted>完整样式和紧凑样式</highlighted>之间切换。<br></br><br></br><highlighted>过滤噪音：</highlighted>彻底屏蔽用户，根据标题或标签中的关键词过滤，从信息流中隐藏整个 subreddit。只看你想看的内容。"
       },
       "feature2": {
-        "headline": "原生开发，体验不同",
-        "description": "没有卡顿，没有等待——只有<highlighted>流畅、即时的响应</highlighted>，跟得上你的滚动速度。原生 Swift 意味着一切都流畅而生动。宽敞的间距，更大的媒体预览，<highlighted>彩色深度指示器</highlighted>让你永远不会在评论串中迷失。完整支持 iPad 的分屏视图，不是简单拉伸。就是你期待的样子。"
+        "headline": "为人而设计",
+        "description": "宽敞的间距、更大的内嵌媒体，还有<highlighted>彩色深度指示器</highlighted>，让你永远不会在评论串中迷失。轻点、长按、回复、以图片形式分享，或移动悬浮的“跳过评论”按钮。<highlighted>一切都如你所期待的那样运作。</highlighted> <br></br><br></br> <highlighted>没有 TL;DR？</highlighted>Ava 提供<highlighted>帖子摘要<modelAvailabilityLink>2</modelAvailabilityLink></highlighted>功能，利用<highlighted>设备端模型</highlighted>快速、免费地生成摘要，同时<highlighted>保护你的隐私！</highlighted>"
       },
       "feature3": {
         "headline": "为 iPad 设计",
-        "description": "不仅仅是拉伸—<highlighted>专为 iPad 精心设计</highlighted>。真正的<highlighted>双栏布局</highlighted>，带有用于 Subreddit 的侧边栏，以及专注的详情视图用于动态、帖子和评论。完全支持<highlighted>分屏视图和多任务处理</highlighted>，间距均衡，缩放自然，适合大屏显示。Ava 适应画布，而不是相反。"
+        "description": "不仅仅是拉伸，而是<highlighted>专为 iPad 精心设计</highlighted>。真正的<highlighted>双栏布局</highlighted>，带有用于 subreddit 的侧边栏，以及专注于信息流、帖子和评论的详情视图。完全支持<highlighted>自适应布局</highlighted>，间距均衡，缩放自然，在大屏上同样有原生体验。<highlighted>是 Ava 适应画布，而不是相反。</highlighted>"
+      },
+      "feature4": {
+        "headline": "适配 Duo",
+        "description": "完全兼容你的新 iPhone Duo。<highlighted>合上、展开、半开、竖屏或横屏</highlighted>，Ava 都能原生适配。无论你想在外屏上使用<highlighted>以内容为中心的紧凑外观</highlighted>，还是在内屏上浏览<highlighted>丰富的内容</highlighted>，都没问题。"
       }
     },
     "notice": "Ava 正在<bold>积极开发中</bold>，<bold>暂未开源</bold>。我目前正在等待 Reddit 关于 API 使用条款申请的回复。在此之前，<highlighted>TestFlight 链接保持禁用状态</highlighted>。",
     "buttons": {
       "testflight": {
-        "title": "TestFlight",
+        "title": "TestFlight Beta",
         "symbol": "fan",
-        "link": "stop looking for the link",
+        "link": "https://testflight.apple.com/join/Ua9VHj99",
         "alt": "TestFlight 按钮",
-        "disabled": "true"
+        "disabled": "false"
       },
-      "subreddit": {
-        "title": "r/AvaApp",
-        "symbol": "reddit",
-        "link": "https://www.reddit.com/r/AvaApp",
-        "alt": "Subreddit 按钮",
+      "discord": {
+        "title": "Discord",
+        "symbol": "discord",
+        "link": "https://discord.gg/Yh3E2YYrKu",
+        "alt": "Discord 按钮",
         "disabled": "false"
       },
       "github": {
@@ -67,17 +72,32 @@
         "disabled": "false"
       },
       "developer": {
-        "title": "开发者",
-        "symbol": "monogram-dark",
-        "link": "https://www.radobley.sk",
-        "alt": "开发者网站按钮",
+        "title": "请我喝杯咖啡",
+        "symbol": "coffee-icon",
+        "link": "https://donate.stripe.com/3cI4gAc0HfDP60D8hZ5gc00",
+        "alt": "捐赠按钮",
         "disabled": "false"
       }
+    },
+    "disclaimers": {
+      "dataCollection": "<sup>1</sup> 出于开发和调试目的，Ava 会收集<highlighted>匿名</highlighted>崩溃报告和部分网络故障报告。数据会<highlighted>在离开你的设备之前进行匿名化处理</highlighted>，HTTP 请求中的 URL、查询参数和正文均会被移除。<highlighted>任何 Reddit 数据都不会离开你的设备。</highlighted>有关数据收集的更多信息，请参阅<highlighted><policy>隐私政策</policy></highlighted>。",
+      "modelAvailability": "<sup>2</sup> 帖子摘要取决于设备端模型是否可用，且仅适用于支持 Apple Intelligence 的设备。"
     },
     "footer": {
       "affiliate": "Ava 是独立的第三方客户端，与 Reddit, Inc. 没有任何关联、背书或连接。",
       "reserved": "保留所有权利。",
-      "appleTrademark": "Apple TV、Apple Watch、iPad、iPad Air、iPhone、iPod 和 iPod touch 是 Apple Inc. 在美国和其他国家的注册商标。"
+      "appleTrademark": "Apple TV、Apple Watch、iPad、iPad Air、iPhone、iPod 和 iPod touch 是 Apple Inc. 在美国和其他国家的注册商标。",
+      "privacyPolicyLink": "隐私政策",
+      "releaseNotesLink": "版本说明",
+      "language": "语言"
     }
+  },
+  "releaseNotes": {
+    "header": "版本说明",
+    "description": "了解 Ava for Reddit 的最新动态：每个版本的新功能、改进和错误修复。"
+  },
+  "privacy": {
+    "title": "隐私政策",
+    "description": "了解 Ava for Reddit 处理哪些信息、如何使用这些信息，以及如何保护你的隐私。"
   }
 }

@@ -21,42 +21,47 @@
     },
     "hero": {
       "headline": "Ava for Reddit <super>(бета)</super>",
-      "subheadline": "Ava — это <highlighted>полностью нативный клиент Reddit для iOS</highlighted>, вдохновлённый <highlighted>лучшим из Apollo</highlighted> и созданный с нуля на <highlighted>Swift и SwiftUI</highlighted>. Каждая деталь тщательно проработана, чтобы работать быстро, выглядеть чисто и <highlighted>быть безошибочно iOS</highlighted>. Ava фокусируется на главном: скорости, приватности, глубокой настройке и отточенном пользовательском опыте — <highlighted>без слежки, сбора данных и компромиссов.</highlighted>"
+      "subheadline": "Ava — это <highlighted>полностью нативный клиент Reddit для iOS</highlighted>, вдохновлённый <highlighted>лучшим из Apollo</highlighted> и созданный с нуля на <highlighted>Swift и SwiftUI</highlighted>. Каждая деталь тщательно проработана, чтобы работать быстро, выглядеть чисто и <highlighted>быть безошибочно iOS</highlighted>. Ava фокусируется на главном: скорости, приватности, глубокой настройке и отточенном пользовательском опыте <highlighted>без слежки, сбора данных и компромиссов<dataCollectionLink>1</dataCollectionLink>.</highlighted>",
+      "buttonTitle": "Присоединиться к бета-версии в TestFlight"
     },
     "compatibility": {
       "headline": "Доступно на:",
-      "atLaunch": "Скоро",
-      "later": "Конец 2026",
+      "atLaunch": "Загрузить в TestFlight",
+      "later": "Позже",
       "footer": "Минимальная поддерживаемая версия — 26 и новее"
     },
     "features": {
       "feature1": {
         "headline": "Ваш Reddit, на ваш вкус",
-        "description": "Настраивайте то, к чему другие приложения не дают доступа. Выбирайте <highlighted>темы</highlighted>, регулируйте отступы и поля постов, скрывайте кнопки голосования, если они мешают. Хотите информацию о сабреддите вверху? Внизу? Готово. Переключайтесь между <highlighted>полным и компактным стилем</highlighted> когда захотите.<br></br><br></br><highlighted>Фильтруйте шум:</highlighted> полностью блокируйте пользователей, фильтруйте по ключевым словам в заголовках или флейрах, скрывайте целые сабреддиты из лент. Видьте только то, что хотите видеть."
+        "description": "Настраивайте то, к чему другие приложения не дают доступа. Выбирайте <highlighted>стиль</highlighted>, регулируйте отступы и поля постов, скрывайте кнопки голосования, если они мешают. Хотите информацию о сабреддите вверху? Внизу? Готово. Переключайтесь между <highlighted>полным и компактным стилем</highlighted> когда захотите.<br></br><br></br><highlighted>Фильтруйте шум:</highlighted> полностью блокируйте пользователей, фильтруйте по ключевым словам в заголовках или флейрах, скрывайте целые сабреддиты из лент. Видьте только то, что хотите видеть."
       },
       "feature2": {
-        "headline": "Нативная разработка — чувствуется сразу",
-        "description": "Никаких лагов, никакого ожидания — только <highlighted>плавные мгновенные отклики</highlighted>, которые успевают за вашей скоростью прокрутки. Нативный Swift означает, что всё работает плавно и живо. Просторные интервалы, увеличенные превью медиа, <highlighted>цветные индикаторы глубины</highlighted>, чтобы вы никогда не потерялись в ветках комментариев. Полная поддержка iPad с настоящим split view. Просто работает так, как вы ожидаете."
+        "headline": "Создано для людей",
+        "description": "Просторные интервалы, крупные медиа прямо в ленте и <highlighted>цветные индикаторы глубины</highlighted>, чтобы вы никогда не потерялись в ветках комментариев. Нажимайте, удерживайте, отвечайте, делитесь в виде изображения или перемещайте плавающую кнопку пропуска комментария. <highlighted>Всё просто работает так, как вы ожидаете.</highlighted> <br></br><br></br> <highlighted>Нет TL;DR?</highlighted> В Ava есть функция <highlighted>«Сводки постов»<modelAvailabilityLink>2</modelAvailabilityLink></highlighted>, которая использует <highlighted>модель на устройстве</highlighted>, поэтому вы получаете сводки быстро и бесплатно, а они <highlighted>остаются приватными!</highlighted>"
       },
       "feature3": {
         "headline": "Создано для iPad",
-        "description": "Не просто растянуто — <highlighted>настоящим образом спроектировано для iPad</highlighted>. Настоящая <highlighted>двухколоночная верстка</highlighted> с боковой панелью для сабреддитов и сфокусированным детальным просмотром для лент, постов и комментариев. Полная поддержка <highlighted>Split View и многозадачности</highlighted>, сбалансированные отступы и масштабирование, которые ощущаются нативно на больших экранах. Ava подстраивается под пространство, а не наоборот."
+        "description": "Не просто растянуто, а <highlighted>по-настоящему спроектировано для iPad</highlighted>. Полноценный <highlighted>двухколоночный макет</highlighted> с боковой панелью для сабреддитов и сфокусированным детальным просмотром лент, постов и комментариев. Полная поддержка <highlighted>адаптивного макета</highlighted>, сбалансированные отступы и масштабирование, которые ощущаются нативно на больших экранах. <highlighted>Ava подстраивается под пространство, а не наоборот.</highlighted>"
+      },
+      "feature4": {
+        "headline": "Готово для Duo",
+        "description": "Полная совместимость с вашим новым iPhone Duo. <highlighted>Закрыт, открыт, полуоткрыт, в портретной или альбомной ориентации</highlighted>. Ava нативно адаптируется к любому режиму, хотите ли вы <highlighted>компактный вид с акцентом на контент</highlighted> на внешнем дисплее или <highlighted>насыщенный контент</highlighted> на внутреннем."
       }
     },
     "notice": "Ava находится в <bold>активной разработке</bold> и <bold>не является open source (пока)</bold>. В данный момент я жду ответа по моему запросу на условия использования API от Reddit. До тех пор <highlighted>ссылка на TestFlight остаётся неактивной</highlighted>.",
     "buttons": {
       "testflight": {
-        "title": "TestFlight",
+        "title": "TestFlight Beta",
         "symbol": "fan",
-        "link": "stop looking for the link",
+        "link": "https://testflight.apple.com/join/Ua9VHj99",
         "alt": "Кнопка TestFlight",
-        "disabled": "true"
+        "disabled": "false"
       },
-      "subreddit": {
-        "title": "r/AvaApp",
-        "symbol": "reddit",
-        "link": "https://www.reddit.com/r/AvaApp",
-        "alt": "Кнопка сабреддита",
+      "discord": {
+        "title": "Discord",
+        "symbol": "discord",
+        "link": "https://discord.gg/Yh3E2YYrKu",
+        "alt": "Кнопка Discord",
         "disabled": "false"
       },
       "github": {
@@ -67,17 +72,32 @@
         "disabled": "false"
       },
       "developer": {
-        "title": "Разработчик",
-        "symbol": "monogram-dark",
-        "link": "https://www.radobley.sk",
-        "alt": "Кнопка сайта разработчика",
+        "title": "Угостите меня кофе",
+        "symbol": "coffee-icon",
+        "link": "https://donate.stripe.com/3cI4gAc0HfDP60D8hZ5gc00",
+        "alt": "Кнопка пожертвования",
         "disabled": "false"
       }
+    },
+    "disclaimers": {
+      "dataCollection": "<sup>1</sup> В целях разработки и отладки Ava собирает <highlighted>анонимные</highlighted> отчёты о сбоях и некоторые отчёты о сетевых ошибках. Данные <highlighted>обезличиваются до того, как покинут ваше устройство</highlighted>, а URL-адреса, параметры и тела удаляются из HTTP-запросов. <highlighted>Данные Reddit никогда не покидают ваше устройство.</highlighted> Подробнее о сборе данных читайте в <highlighted><policy>Политике конфиденциальности</policy></highlighted>.",
+      "modelAvailability": "<sup>2</sup> Работа сводок постов зависит от доступности модели на устройстве; функция доступна только на устройствах с поддержкой Apple Intelligence."
     },
     "footer": {
       "affiliate": "Ava — независимый сторонний клиент, не связанный, не одобренный и не связанный с Reddit, Inc.",
       "reserved": "Все права защищены.",
-      "appleTrademark": "Apple TV, Apple Watch, iPad, iPad Air, iPhone, iPod и iPod touch являются товарными знаками Apple Inc., зарегистрированными в США и других странах."
+      "appleTrademark": "Apple TV, Apple Watch, iPad, iPad Air, iPhone, iPod и iPod touch являются товарными знаками Apple Inc., зарегистрированными в США и других странах.",
+      "privacyPolicyLink": "Политика конфиденциальности",
+      "releaseNotesLink": "Примечания к выпускам",
+      "language": "Язык"
     }
+  },
+  "releaseNotes": {
+    "header": "Примечания к выпускам",
+    "description": "Узнайте, что нового в Ava for Reddit: новые функции, улучшения и исправления ошибок в каждом выпуске."
+  },
+  "privacy": {
+    "title": "Политика конфиденциальности",
+    "description": "Узнайте, какую информацию обрабатывает Ava for Reddit, как она используется и как защищена ваша конфиденциальность."
   }
 }

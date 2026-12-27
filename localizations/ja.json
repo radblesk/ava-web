@@ -21,42 +21,47 @@
     },
     "hero": {
       "headline": "Ava for Reddit <super>(ベータ版)</super>",
-      "subheadline": "Avaは、<highlighted>Apolloの優れた点</highlighted>から着想を得て、<highlighted>SwiftとSwiftUI</highlighted>でゼロから作られた<highlighted>完全ネイティブなiOS向けRedditクライアント</highlighted>です。すべての細部が丁寧に作り込まれ、高速でクリーン、そして<highlighted>紛れもなくiOSらしい</highlighted>体験を実現します。Avaが大切にしているのは、スピード、プライバシー、細かなカスタマイズ性、そして洗練されたユーザー体験—<highlighted>トラッキングもデータ収集も妥協も一切ありません。</highlighted>"
+      "subheadline": "Avaは、<highlighted>Apolloの優れた点</highlighted>から着想を得て、<highlighted>SwiftとSwiftUI</highlighted>でゼロから作られた<highlighted>完全ネイティブなiOS向けRedditクライアント</highlighted>です。すべての細部が丁寧に作り込まれ、高速でクリーン、そして<highlighted>紛れもなくiOSらしい</highlighted>体験を実現します。Avaが大切にしているのは、スピード、プライバシー、細かなカスタマイズ性、そして洗練されたユーザー体験です。<highlighted>トラッキングもデータ収集も妥協も一切ありません<dataCollectionLink>1</dataCollectionLink>。</highlighted>",
+      "buttonTitle": "TestFlightベータ版に参加"
     },
     "compatibility": {
       "headline": "対応プラットフォーム:",
-      "atLaunch": "近日公開",
-      "later": "2026年後半",
+      "atLaunch": "TestFlightでダウンロード",
+      "later": "後日対応",
       "footer": "最小対応バージョンは26以降です"
     },
     "features": {
       "feature1": {
         "headline": "あなたのReddit、あなたのスタイルで",
-        "description": "他のアプリでは触れない部分まで自由にカスタマイズ。<highlighted>テーマ</highlighted>を選び、投稿の間隔や余白を調整し、邪魔なら投票ボタンを非表示に。サブレディット情報を上に表示?下に表示?お好みのままに。<highlighted>フルスタイルとコンパクトスタイル</highlighted>をいつでも切り替え可能。<br></br><br></br><highlighted>ノイズをフィルタリング:</highlighted>ユーザーを完全にブロック、タイトルやフレアのキーワードでフィルタ、フィード全体から特定のサブレディットを非表示に。見たいものだけを表示します。"
+        "description": "他のアプリでは触れない部分まで自由にカスタマイズ。<highlighted>スタイル</highlighted>を選び、投稿の間隔や余白を調整し、邪魔なら投票ボタンを非表示に。サブレディット情報を上に表示?下に表示?お好みのままに。<highlighted>フルスタイルとコンパクトスタイル</highlighted>をいつでも切り替え可能。<br></br><br></br><highlighted>ノイズをフィルタリング:</highlighted>ユーザーを完全にブロック、タイトルやフレアのキーワードでフィルタ、フィード全体から特定のサブレディットを非表示に。見たいものだけを表示します。"
       },
       "feature2": {
-        "headline": "ネイティブ設計だから、体感が違う",
-        "description": "ラグもなく、待ち時間もなく—ただ<highlighted>スムーズで即座のレスポンス</highlighted>が、あなたのスクロール速度についてきます。ネイティブSwiftだからこそ、すべてが滑らかで生き生きと動きます。ゆとりのある間隔、大きなメディアプレビュー、<highlighted>色分けされた階層インジケーター</highlighted>でコメントツリーを見失うことはありません。iPadでは本格的なスプリットビューに完全対応。期待通りに、ただ動きます。"
+        "headline": "人のために作られたデザイン",
+        "description": "ゆとりのある間隔、大きなインラインメディア、そして<highlighted>色分けされた階層インジケーター</highlighted>で、コメントツリーを見失うことはありません。タップ、長押し、返信、画像として共有、フローティング式のコメントスキップボタンの移動も自由自在。<highlighted>すべてが期待どおりに動きます。</highlighted> <br></br><br></br> <highlighted>TL;DRがない?</highlighted> Avaには<highlighted>デバイス上のモデル</highlighted>を活用した<highlighted>投稿の要約<modelAvailabilityLink>2</modelAvailabilityLink></highlighted>機能があり、すばやく無料で要約を確認できます。しかも<highlighted>プライバシーは守られたまま!</highlighted>"
       },
       "feature3": {
         "headline": "iPad向けに設計",
-        "description": "単に引き伸ばしただけではありません。<highlighted>iPadのために本格的に設計</highlighted>されています。サブレディット用のサイドバーと、フィード、投稿、コメントに集中できる詳細ビューを備えた、真の<highlighted>2カラムレイアウト</highlighted>。<highlighted>Split Viewとマルチタスク</highlighted>への完全対応、バランスの取れた余白、大画面でもネイティブに感じられるスケーリング。Avaはキャンバスに適応し、逆ではありません。"
+        "description": "単に引き伸ばしただけではなく、<highlighted>iPadのためにしっかりと設計</highlighted>されています。サブレディット用のサイドバーと、フィード、投稿、コメントに集中できる詳細ビューを備えた、真の<highlighted>2カラムレイアウト</highlighted>。<highlighted>アダプティブレイアウト</highlighted>への完全対応、バランスの取れた余白、大画面でもネイティブに感じられるスケーリング。<highlighted>Avaがキャンバスに適応します。その逆ではありません。</highlighted>"
+      },
+      "feature4": {
+        "headline": "Duo対応",
+        "description": "新しいiPhone Duoに完全対応。<highlighted>閉じた状態、開いた状態、半開き、縦向き、横向き</highlighted>。外側のディスプレイでは<highlighted>コンパクトでコンテンツ中心の表示</highlighted>、内側のディスプレイでは<highlighted>リッチなコンテンツ</highlighted>と、Avaはあらゆる状態にネイティブに適応します。"
       }
     },
     "notice": "Avaは<bold>現在開発中</bold>で、<bold>オープンソースではありません(今のところ)</bold>。現在、RedditへのAPI利用規約に関するリクエストの返答待ちです。それまで<highlighted>TestFlightリンクは無効</highlighted>のままとなります。",
     "buttons": {
       "testflight": {
-        "title": "TestFlight",
+        "title": "TestFlight Beta",
         "symbol": "fan",
-        "link": "stop looking for the link",
+        "link": "https://testflight.apple.com/join/Ua9VHj99",
         "alt": "TestFlightボタン",
-        "disabled": "true"
+        "disabled": "false"
       },
-      "subreddit": {
-        "title": "r/AvaApp",
-        "symbol": "reddit",
-        "link": "https://www.reddit.com/r/AvaApp",
-        "alt": "サブレディットボタン",
+      "discord": {
+        "title": "Discord",
+        "symbol": "discord",
+        "link": "https://discord.gg/Yh3E2YYrKu",
+        "alt": "Discordボタン",
         "disabled": "false"
       },
       "github": {
@@ -67,17 +72,32 @@
         "disabled": "false"
       },
       "developer": {
-        "title": "開発者",
-        "symbol": "monogram-dark",
-        "link": "https://www.radobley.sk",
-        "alt": "開発者ウェブサイトボタン",
+        "title": "コーヒーをおごる",
+        "symbol": "coffee-icon",
+        "link": "https://donate.stripe.com/3cI4gAc0HfDP60D8hZ5gc00",
+        "alt": "寄付ボタン",
         "disabled": "false"
       }
+    },
+    "disclaimers": {
+      "dataCollection": "<sup>1</sup> 開発およびデバッグの目的で、Avaは<highlighted>匿名の</highlighted>クラッシュレポートと一部のネットワークエラーレポートを収集します。データは<highlighted>デバイスから送信される前に匿名化</highlighted>され、HTTPリクエストからURL、クエリ、本文が取り除かれます。<highlighted>Redditのデータがデバイスの外に出ることは一切ありません。</highlighted>データ収集の詳細については、<highlighted><policy>プライバシーポリシー</policy></highlighted>をご覧ください。",
+      "modelAvailability": "<sup>2</sup> 投稿の要約は、デバイス上のモデルの利用可否に左右され、Apple Intelligence対応デバイスでのみ利用できます。"
     },
     "footer": {
       "affiliate": "Avaは独立したサードパーティクライアントであり、Reddit, Inc.との提携、承認、関連は一切ありません。",
       "reserved": "全著作権所有。",
-      "appleTrademark": "Apple TV、Apple Watch、iPad、iPad Air、iPhone、iPod、iPod touchは、米国およびその他の国で登録されたApple Inc.の商標です。"
+      "appleTrademark": "Apple TV、Apple Watch、iPad、iPad Air、iPhone、iPod、iPod touchは、米国およびその他の国で登録されたApple Inc.の商標です。",
+      "privacyPolicyLink": "プライバシーポリシー",
+      "releaseNotesLink": "リリースノート",
+      "language": "言語"
     }
+  },
+  "releaseNotes": {
+    "header": "リリースノート",
+    "description": "Ava for Redditの最新情報。各リリースの新機能、改善点、バグ修正をご確認いただけます。"
+  },
+  "privacy": {
+    "title": "プライバシーポリシー",
+    "description": "Ava for Redditが処理する情報、その利用方法、プライバシー保護の取り組みについてご確認いただけます。"
   }
 }
