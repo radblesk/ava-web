@@ -1,13 +1,7 @@
+import type { ReleaseNotesEntry } from "@/types/releaseNotes";
+
 const githubBase: string =
   "https://raw.githubusercontent.com/radblesk/avaapp-changelog/refs/heads/production";
-
-interface ReleaseNotesEntry {
-  version: string;
-  build: number;
-  file: string;
-  date: string; // ISO date (YYYY-MM-DD)
-  type: string;
-}
 
 // Parses an ISO date
 function parseReleaseDate(value: string): Date {

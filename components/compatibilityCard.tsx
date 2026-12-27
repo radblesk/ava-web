@@ -1,17 +1,11 @@
 import { useTranslations } from "next-intl";
-
-// Type
-type Props = {
-  os: string;
-  atLaunch?: boolean;
-  index: number;
-};
+import type { CompatibilityCardProps } from "@/types/components";
 
 export default function CompatibilityCard({
   os,
   atLaunch = false,
   index,
-}: Props) {
+}: CompatibilityCardProps) {
   const t = useTranslations("homepage.compatibility");
   const delay = (index * 0.5) % 3;
 

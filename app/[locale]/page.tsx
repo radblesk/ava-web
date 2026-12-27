@@ -11,6 +11,7 @@
 import type { Metadata } from "next";
 import { useTranslations } from "next-intl";
 import { pageAlternates } from "@/lib/alternates";
+import type { LocalePageProps } from "@/types/pages";
 import Image from "next/image";
 
 // Components Imports
@@ -31,11 +32,9 @@ import FeatureBlock4 from "@/components/FeatureBlock4";
 // Localization import
 import en from "@/localizations/en.json";
 
-type Props = {
-  params: Promise<{ locale: string }>;
-};
-
-export async function generateMetadata({ params }: Props): Promise<Metadata> {
+export async function generateMetadata({
+  params,
+}: LocalePageProps): Promise<Metadata> {
   const { locale } = await params;
   return { alternates: pageAlternates(locale) };
 }

@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { validateAuthorization } from "@/lib/validation";
+import type { ReleaseNotesEntry } from "@/types/releaseNotes";
 
 const githubBase: string =
   "https://raw.githubusercontent.com/radblesk/avaapp-changelog/refs/heads/production";
@@ -27,8 +28,7 @@ export async function GET(request: NextRequest) {
         throw new Error("Failed to fetch release notes index");
       }
 
-      const releases: { version: string; build: number }[] =
-        await indexResponse.json();
+      const releases: ReleaseNotesEntry[] = await indexResponse.json();
       const latest = releases.find(
         (release) =>
           (!version || release.version === version) &&

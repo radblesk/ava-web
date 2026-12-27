@@ -20,12 +20,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { siteUrl } from "@/lib/alternates";
 import { socialMetadata } from "@/lib/socialMetadata";
-
-// Types
-type Props = {
-  children: React.ReactNode;
-  params: Promise<{ locale: string }>;
-};
+import type { LocaleLayoutProps } from "@/types/pages";
 
 // Fonts
 const avaSans = Reddit_Sans({
@@ -55,7 +50,9 @@ export function generateViewport(): Viewport {
 }
 
 // MARK: - Metadata
-export async function generateMetadata({ params }: Props): Promise<Metadata> {
+export async function generateMetadata({
+  params,
+}: LocaleLayoutProps): Promise<Metadata> {
   // Detect locale from params and get translations for metadata
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "metadata" });
@@ -122,7 +119,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   };
 }
 
-export default async function LocaleLayout({ children, params }: Props) {
+export default async function LocaleLayout({
+  children,
+  params,
+}: LocaleLayoutProps) {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "metadata" });
   if (!hasLocale(routing.locales, locale)) {
