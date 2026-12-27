@@ -5,6 +5,19 @@ interface ReleaseNotesEntry {
   version: string;
   build: number;
   file: string;
+  date: string; // ISO date (YYYY-MM-DD)
+  type: string;
+}
+
+// Parses an ISO date
+function parseReleaseDate(value: string): Date {
+  const date = new Date(value.replace(/^(\d{2})-(\d{2})-(\d{4})$/, "$3-$2-$1"));
+
+  if (Number.isNaN(date.getTime())) {
+    throw new Error(`Invalid release date: ${value}`);
+  }
+
+  return date;
 }
 
 export async function fetchReleaseNotes() {
@@ -34,6 +47,7 @@ export async function fetchReleaseNotes() {
 
       return {
         ...release,
+        date: parseReleaseDate(release.date),
         releaseNotes: await response.text(),
       };
     }),
