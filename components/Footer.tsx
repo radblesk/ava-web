@@ -3,6 +3,7 @@ import SectionHeader from "@/components/SectionHeader";
 import Image from "next/image";
 import footerLogo from "@/public/wide-dark.svg";
 import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
 
 export default function Footer() {
   const t = useTranslations("homepage");
@@ -39,19 +40,19 @@ export default function Footer() {
       <div className="flex items-center gap-2">
         <p>{t("footer.reserved")}</p>
         <div className="h-3 w-px -skew-12 bg-orange-600 dark:bg-orange-500"></div>
-        <a
+        <Link
           href="/privacy"
           className="transition-colors hover:text-orange-600 dark:hover:text-orange-500"
         >
           {t("footer.privacyPolicyLink")}
-        </a>
+        </Link>
         <div className="h-3 w-px -skew-12 bg-orange-600 dark:bg-orange-500"></div>
-        <a
+        <Link
           href="/release-notes"
           className="transition-colors hover:text-orange-600 dark:hover:text-orange-500"
         >
           {t("footer.releaseNotesLink")}
-        </a>
+        </Link>
       </div>
       <LanguageSwitcher />
     </footer>

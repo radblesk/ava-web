@@ -11,6 +11,7 @@
 import type { Metadata } from "next";
 import { useTranslations } from "next-intl";
 import { pageAlternates } from "@/lib/alternates";
+import { Link } from "@/i18n/navigation";
 import type { LocalePageProps } from "@/types/pages";
 import Image from "next/image";
 
@@ -242,13 +243,12 @@ export default function Home() {
                   </span>
                 ),
                 policy: (chunks) => (
-                  // eslint-disable-next-line @next/next/no-html-link-for-pages
-                  <a
+                  <Link
                     href="/privacy"
                     className="font-bold underline hover:text-orange-600 dark:hover:text-orange-500"
                   >
                     {chunks}
-                  </a>
+                  </Link>
                 ),
                 sup: (chunks) => <sup>{chunks}</sup>,
               })}

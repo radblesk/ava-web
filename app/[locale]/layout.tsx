@@ -152,7 +152,9 @@ export default async function LocaleLayout({
   };
 
   return (
-    <html lang={locale} className="scroll-smooth">
+    // data-scroll-behavior turns smooth scrolling off while changing pages,
+    // otherwise Link opens pages scrolled down by the height of the navbar
+    <html lang={locale} className="scroll-smooth" data-scroll-behavior="smooth">
       <head>
         <script
           type="application/ld+json"
@@ -162,8 +164,8 @@ export default async function LocaleLayout({
       <body
         className={`${avaSans.variable} ${avaMono.variable} font-sans antialiased select-none`}
       >
-        <Navbar />
         <NextIntlClientProvider>
+          <Navbar />
           {children}
           {/* Divider */}
           <div className="bg-foreground my-16 h-px w-full mask-x-from-0"></div>
