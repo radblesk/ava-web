@@ -1,10 +1,11 @@
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
-import { getTranslations } from "next-intl/server";
+import { getFormatter, getTranslations } from "next-intl/server";
 import { fetchReleaseNotes } from "@/lib/fetchReleaseNotes";
 
 export default async function Page() {
   const t = await getTranslations("releaseNotes");
+  const format = await getFormatter();
   const releaseNotes = await fetchReleaseNotes();
 
   return (
@@ -18,6 +19,23 @@ export default async function Page() {
             <div className="">
               <h2 className="text-2xl">{entry.version}</h2>
               <h3 className="text-md">build {entry.build}</h3>
+              <h3 className="text-md">
+                {format.dateTime(entry.date, {
+                  dateStyle: "long",
+                  timeZone: "UTC",
+                })}
+              </h3>
+              <h3 className="mt-2 text-sm">
+                <span
+                  className={`inline-block rounded-full border px-2 uppercase ${
+                    entry.type === "beta"
+                      ? "border-orange-600 text-orange-600 dark:border-orange-500 dark:text-orange-500"
+                      : "border-blue-600 text-blue-600 dark:border-blue-500 dark:text-blue-500"
+                  }`}
+                >
+                  {entry.type}
+                </span>
+              </h3>
             </div>
 
             <article key={entry.file} className="prose dark:prose-invert">

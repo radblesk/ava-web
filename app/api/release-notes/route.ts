@@ -1,5 +1,4 @@
 import { NextRequest, NextResponse } from "next/server";
-import { latestBuild, latestVersion } from "@/lib/releaseNotes";
 import { validateAuthorization } from "@/lib/validation";
 
 const githubBase: string =
@@ -13,34 +12,43 @@ export async function GET(request: NextRequest) {
 
   // Read request parameters
   const params = request.nextUrl.searchParams;
-  const version = params.get("version") ?? latestVersion;
-  const build = params.get("build") ?? latestBuild;
-
-  // Construct version key (e.g., 1.0-4) and final path to release notes file on GitHub
-  const versionKey = version && build ? `${version}-${build}` : version;
-  const finalPath: string = `${githubBase}/release-notes/${versionKey}.md`;
+  let version = params.get("version");
+  let build = params.get("build");
 
   // Fetch and return the release notes from GitHub
   try {
-    if (!versionKey) {
+    // Fill in missing parameters from the newest matching release in the index
+    if (!version || !build) {
       const indexResponse = await fetch(`${githubBase}/index.json`, {
-        next: { revalidate: 300 },
+        cache: "no-store",
       });
 
       if (!indexResponse.ok) {
         throw new Error("Failed to fetch release notes index");
       }
 
-      const releases = await indexResponse.json();
-      const latest = releases[0];
+      const releases: { version: string; build: number }[] =
+        await indexResponse.json();
+      const latest = releases.find(
+        (release) =>
+          (!version || release.version === version) &&
+          (!build || String(release.build) === build),
+      );
 
       if (!latest) {
         return NextResponse.json(
-          { error: "Not release notes found" },
+          { error: "No release notes found" },
           { status: 404 },
         );
       }
+
+      version = latest.version;
+      build = String(latest.build);
     }
+
+    // Construct version key (e.g., 1.0-4) and final path to release notes file on GitHub
+    const versionKey = `${version}-${build}`;
+    const finalPath: string = `${githubBase}/release-notes/${versionKey}.md`;
 
     if (!/^\d+\.\d+(?:\.\d+)?-\d+$/.test(versionKey)) {
       return NextResponse.json({ error: "Invalid version" }, { status: 400 });
