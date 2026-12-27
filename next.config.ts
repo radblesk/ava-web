@@ -21,8 +21,8 @@ const nextConfig: NextConfig = {
   },
   reactCompiler: true,
   experimental: {
-    agentUpgrade: false
-  }
+    agentUpgrade: false,
+  },
 };
 
 const withNextIntl = createNextIntlPlugin();

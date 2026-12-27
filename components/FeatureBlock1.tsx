@@ -2,7 +2,7 @@ import Image from "next/image";
 
 // Media Import
 import bezel from "@/public/bezel-portrait.png";
-import screen from "@/public/feed-screen.webp"
+import screen from "@/public/feed-screen.webp";
 import { useTranslations } from "next-intl";
 
 export default function FeatureBlock1() {
